@@ -1,0 +1,7 @@
+.button1 {
+	-fx-background-color:  rgba(59, 130, 246, 0.2);
+	-fx-effect:  dropshadow(gaussian, rgba(0,0,0,0.15), 6, 0.1, 0, 3);
+	-fx-border-color:  black;
+	-fx-border-radius: 20;
+	-fx-background-radius: 20;
+}
